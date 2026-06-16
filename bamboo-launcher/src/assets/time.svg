@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="983" height="983" viewBox="0 0 983 983">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.146" y1="0.146" x2="0.854" y2="0.854" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="0.493" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.997" stop-color="#fff" stop-opacity="0.302"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="-0.184" y1="0.179" x2="1.23" y2="0.837" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.702"/>
+      <stop offset="0.519" stop-color="#fff" stop-opacity="0.451"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.549"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_8" data-name="Group 8" transform="translate(-3505 -2613)">
+    <g id="Group_7" data-name="Group 7">
+      <path id="Path_30" data-name="Path 30" d="M491.5,0C762.948,0,983,220.052,983,491.5S762.948,983,491.5,983,0,762.948,0,491.5,220.052,0,491.5,0Z" transform="translate(3505 2613)" fill="#f9c10b"/>
+      <path id="Path_25" data-name="Path 25" d="M492.994,26.55c257.182,0,466.444,209.261,466.444,466.444S750.176,959.437,492.994,959.437,26.55,750.176,26.55,492.994,235.811,26.55,492.994,26.55m0-24.55C221.818,2,2,221.818,2,492.994S221.818,983.987,492.994,983.987,983.987,764.169,983.987,492.994,764.169,2,492.994,2Z" transform="translate(3503 2611.764)" fill="url(#linear-gradient)"/>
+      <path id="Path_26" data-name="Path 26" d="M236.129,436.534l-57.3-74.091a147.812,147.812,0,0,1-30.2-76.939L127.963,54.1A49.117,49.117,0,0,0,78.864,5h0a49.117,49.117,0,0,0-49.1,49.1L11.058,293.95a147.246,147.246,0,0,0,51.6,123.779L166.7,505.961a49.044,49.044,0,0,0,69.426,0h0A49.044,49.044,0,0,0,236.129,436.534Z" transform="translate(3917.13 2756.063)" fill="url(#linear-gradient-2)"/>
+    </g>
+  </g>
+</svg>

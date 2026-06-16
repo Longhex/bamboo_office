@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1051.933" height="946.739" viewBox="0 0 1051.933 946.739">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.017" y1="0.046" x2="0.894" y2="1.021" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="0.493" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.997" stop-color="#fff" stop-opacity="0.302"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_9" data-name="Group 9" transform="translate(-4944.756 -2587)">
+    <g id="icons8-folder" transform="translate(4942.756 2585)">
+      <path id="Path_33" data-name="Path 33" d="M896.143,159.79H475.37L446.757,73.952A105.217,105.217,0,0,0,346.929,2H107.193A105.164,105.164,0,0,0,2,107.193V790.949a157.78,157.78,0,0,0,157.79,157.79H896.143a157.78,157.78,0,0,0,157.79-157.79V317.58A157.78,157.78,0,0,0,896.143,159.79Z" fill="#3596f3"/>
+      <path id="Path_34" data-name="Path 34" d="M346.929,28.3a78.732,78.732,0,0,1,74.845,53.964L450.386,168.1l6.049,17.988H896.143A131.607,131.607,0,0,1,1027.634,317.58v473.37A131.607,131.607,0,0,1,896.143,922.441H159.79A131.607,131.607,0,0,1,28.3,790.949V107.193A78.991,78.991,0,0,1,107.193,28.3H346.929m0-26.3H107.193A105.164,105.164,0,0,0,2,107.193V790.949a157.78,157.78,0,0,0,157.79,157.79H896.143a157.78,157.78,0,0,0,157.79-157.79V317.58a157.78,157.78,0,0,0-157.79-157.79H475.37L446.757,73.952A105.217,105.217,0,0,0,346.929,2Z" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>

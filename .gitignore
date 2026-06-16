@@ -1,0 +1,20 @@
+# Exclude huge built files and archives
+*.dmg
+*.zip
+*.tar.gz
+
+# Node / Frontend
+node_modules/
+dist/
+.env
+.env.*
+
+# Rust / Tauri builds
+bamboo-launcher/src-tauri/target/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# LibreOffice backups
+bamboo-office/backup/

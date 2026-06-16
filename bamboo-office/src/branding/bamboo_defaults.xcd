@@ -1,0 +1,278 @@
+<?xml version="1.0"?>
+<oor:data xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:oor="http://openoffice.org/2001/registry">
+  <dependency file="main"/>
+  
+  <!-- Default Icon Theme and Persona Theme -->
+  <oor:component-data oor:name="Common" oor:package="org.openoffice.Office">
+    <node oor:name="Misc">
+      <prop oor:name="SymbolStyle" oor:op="fuse">
+        <value>bamboo_svg</value>
+      </prop>
+      <prop oor:name="Persona" oor:op="fuse">
+        <value>own</value>
+      </prop>
+      <prop oor:name="PersonaSettings" oor:op="fuse">
+        <value>bamboo;Bamboo;bamboo/preview.png;bamboo/header.png;bamboo/footer.png;#ffffff;#4a7c59</value>
+      </prop>
+      <!-- Disable built-in Start Center — Bamboo Launcher (Tauri) replaces it -->
+      <prop oor:name="ShowWelcomeScreen" oor:op="fuse">
+        <value>false</value>
+      </prop>
+    </node>
+    <node oor:name="Help">
+      <node oor:name="StartCenter">
+        <prop oor:name="StartCenterThumbnailsBackgroundColor" oor:op="fuse">
+          <value>16777215</value>
+        </prop>
+        <prop oor:name="StartCenterThumbnailsTextColor" oor:op="fuse">
+          <value>16777215</value>
+        </prop>
+      </node>
+    </node>
+  </oor:component-data>
+
+  <!-- Default UI Layout to Tabbed (Notebookbar) -->
+  <oor:component-data oor:name="ToolbarMode" oor:package="org.openoffice.Office.UI">
+    <prop oor:name="ActiveCalc" oor:op="fuse">
+      <value>notebookbar.ui</value>
+    </prop>
+    <prop oor:name="ActiveDraw" oor:op="fuse">
+      <value>notebookbar.ui</value>
+    </prop>
+    <prop oor:name="ActiveImpress" oor:op="fuse">
+      <value>notebookbar.ui</value>
+    </prop>
+    <prop oor:name="ActiveWriter" oor:op="fuse">
+      <value>notebookbar.ui</value>
+    </prop>
+    <node oor:name="Applications">
+      <node oor:name="Writer" oor:op="fuse">
+        <prop oor:name="Active" oor:op="fuse">
+          <value>Tabbed</value>
+        </prop>
+      </node>
+      <node oor:name="Calc" oor:op="fuse">
+        <prop oor:name="Active" oor:op="fuse">
+          <value>Tabbed</value>
+        </prop>
+      </node>
+      <node oor:name="Impress" oor:op="fuse">
+        <prop oor:name="Active" oor:op="fuse">
+          <value>Tabbed</value>
+        </prop>
+      </node>
+      <node oor:name="Draw" oor:op="fuse">
+        <prop oor:name="Active" oor:op="fuse">
+          <value>Tabbed</value>
+        </prop>
+      </node>
+    </node>
+  </oor:component-data>
+
+  <!-- Product Identity and Branding Overrides -->
+  <oor:component-data oor:name="Setup" oor:package="org.openoffice">
+    <node oor:name="Product">
+      <prop oor:name="ooName" oor:op="fuse">
+        <value>Bamboo Office</value>
+      </prop>
+      <prop oor:name="ooVendor" oor:op="fuse">
+        <value>Bamboo Office</value>
+      </prop>
+    </node>
+    <node oor:name="L10N">
+      <prop oor:name="ooLocale" oor:op="fuse">
+        <value>vi</value>
+      </prop>
+    </node>
+    <!-- Disable built-in Start Center — soffice will quit when last document closes -->
+    <node oor:name="Office">
+      <prop oor:name="OfficeRestartInProgress" oor:op="fuse">
+        <value>false</value>
+      </prop>
+    </node>
+  </oor:component-data>
+
+  <!-- Locale Settings Override -->
+  <oor:component-data oor:name="System" oor:package="org.openoffice">
+    <node oor:name="L10N">
+      <prop oor:name="Locale" oor:op="fuse">
+        <value>vi-VN</value>
+      </prop>
+      <prop oor:name="UILocale" oor:op="fuse">
+        <value>vi-VN</value>
+      </prop>
+      <prop oor:name="SystemLocale" oor:op="fuse">
+        <value>vi-VN</value>
+      </prop>
+    </node>
+  </oor:component-data>
+
+  <!-- Command Labels Overrides -->
+  <oor:component-data oor:name="GenericCommands" oor:package="org.openoffice.Office.UI">
+    <node oor:name="UserInterface">
+      <node oor:name="Commands">
+        <node oor:name=".uno:Donation" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="en-US">Donate to Bamboo Office</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:Cut" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Cắt</value>
+            <value xml:lang="en-US">Cut</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:Copy" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Sao chép</value>
+            <value xml:lang="en-US">Copy</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:FormatPaintbrush" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Sao chép định dạng</value>
+            <value xml:lang="en-US">Clone Formatting</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:ResetAttributes" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Xóa định dạng</value>
+            <value xml:lang="en-US">Clear Formatting</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:SpellOnline" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Tự động kiểm chính tả</value>
+            <value xml:lang="en-US">Auto Spellcheck</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:EditAnnotation" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Sửa bình luận</value>
+            <value xml:lang="en-US">Edit Comment</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:TraceChangeMode" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Ghi nhận thay đổi</value>
+            <value xml:lang="en-US">Record Changes</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:AcceptChanges" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Quản lý thay đổi</value>
+            <value xml:lang="en-US">Manage Changes</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:ToolProtectionDocument" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Bảo vệ cấu trúc</value>
+            <value xml:lang="en-US">Protect Spreadsheet Structure</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:ShareDocument" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Chia sẻ bảng tính</value>
+            <value xml:lang="en-US">Share Spreadsheet</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:CompareDocuments" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">So sánh tài liệu</value>
+            <value xml:lang="en-US">Compare Documents</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:MergeDocuments" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Trộn tài liệu</value>
+            <value xml:lang="en-US">Merge Documents</value>
+          </prop>
+        </node>
+        <node oor:name=".uno:EditDoc" oor:op="fuse">
+          <prop oor:name="Label" oor:type="xs:string">
+            <value xml:lang="vi">Chế độ chỉnh sửa</value>
+            <value xml:lang="en-US">Edit Mode</value>
+          </prop>
+        </node>
+      </node>
+    </node>
+  </oor:component-data>
+
+  <!-- Default Fonts for Writer Documents -->
+  <oor:component-data oor:name="Writer" oor:package="org.openoffice.Office">
+    <node oor:name="DefaultFont">
+      <prop oor:name="Standard" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="Heading" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="List" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="Caption" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="Index" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+    </node>
+    <node oor:name="DefaultFontAsian">
+      <prop oor:name="Standard" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="Heading" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="List" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="Caption" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="Index" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+    </node>
+    <node oor:name="DefaultFontCTL">
+      <prop oor:name="Standard" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="Heading" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="List" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="Caption" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+      <prop oor:name="Index" oor:type="xs:string" oor:op="fuse">
+        <value>Times New Roman</value>
+      </prop>
+    </node>
+  </oor:component-data>
+
+  <!-- Global VCL Font Fallbacks Map to force Times New Roman defaults -->
+  <oor:component-data oor:name="VCL" oor:package="org.openoffice">
+    <node oor:name="DefaultFonts">
+      <node oor:name="en" oor:op="fuse">
+        <prop oor:name="LATIN_TEXT" oor:type="xs:string" oor:op="fuse">
+          <value>Times New Roman;Liberation Serif;Thorndale AMT;Thorndale;Times;Tinos;Nimbus Roman No9 L;DejaVu Serif;Lucida Serif;Lucida Bright;Timmons;New York;Serif</value>
+        </prop>
+        <prop oor:name="LATIN_SPREADSHEET" oor:type="xs:string" oor:op="fuse">
+          <value>Times New Roman;Liberation Sans;Albany AMT;Albany;Arial;Arimo;Nimbus Sans L;DejaVu Sans;Helvetica;Lucida;Geneva;Helmet;Arial Unicode MS;Lucida Sans Unicode;Tahoma;SansSerif</value>
+        </prop>
+        <prop oor:name="LATIN_HEADING" oor:type="xs:string" oor:op="fuse">
+          <value>Times New Roman;Liberation Sans;Albany AMT;Albany;Arial;Arimo;Nimbus Sans L;DejaVu Sans;Helvetica;Lucida;Geneva;Helmet;Arial Unicode MS;Lucida Sans Unicode;Tahoma;SansSerif</value>
+        </prop>
+        <prop oor:name="LATIN_PRESENTATION" oor:type="xs:string" oor:op="fuse">
+          <value>Times New Roman;Liberation Sans;Albany AMT;Albany;Arial;Arimo;Nimbus Sans L;DejaVu Sans;Helvetica;Lucida;Geneva;Helmet;Arial Unicode MS;Lucida Sans Unicode;Tahoma;SansSerif</value>
+        </prop>
+        <prop oor:name="LATIN_DISPLAY" oor:type="xs:string" oor:op="fuse">
+          <value>Times New Roman;Liberation Sans;Albany AMT;Albany;Arial;Arimo;Nimbus Sans L;DejaVu Sans;Helvetica;Lucida;Geneva;Helmet;Arial Unicode MS;Lucida Sans Unicode;Tahoma;SansSerif</value>
+        </prop>
+      </node>
+    </node>
+  </oor:component-data>
+</oor:data>

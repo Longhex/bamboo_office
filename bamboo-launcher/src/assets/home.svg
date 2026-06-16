@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="983" height="983" viewBox="0 0 983 983">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.146" y1="0.146" x2="0.854" y2="0.854" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="0.493" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.997" stop-color="#fff" stop-opacity="0.302"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_Home">
+    <!-- Circle background (Indigo/Purple color) -->
+    <path d="M491.5,0C762.948,0,983,220.052,983,491.5S762.948,983,491.5,983,0,762.948,0,491.5,220.052,0,491.5,0Z" fill="#6366f1"/>
+    <!-- Circle highlight/gloss gradient -->
+    <path d="M492.994,26.55c257.182,0,466.444,209.261,466.444,466.444S750.176,959.437,492.994,959.437,26.55,750.176,26.55,492.994,235.811,26.55,492.994,26.55m0-24.55C221.818,2,2,221.818,2,492.994S221.818,983.987,492.994,983.987,983.987,764.169,983.987,492.994,764.169,2,492.994,2Z" fill="url(#linear-gradient)"/>
+    <!-- House icon path (White, with nice clean rounded/sharp shapes) -->
+    <path d="M491.5,250 L200,480 L260,480 L260,750 A30,30 0 0 0 290,780 L420,780 L420,580 A10,10 0 0 1 430,570 L553,570 A10,10 0 0 1 563,580 L563,780 L693,780 A30,30 0 0 0 723,750 L723,480 L783,480 Z" fill="#ffffff"/>
+  </g>
+</svg>
